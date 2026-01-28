@@ -20,3 +20,24 @@ Analytics visualization using Streamlit
 A lightweight AI-powered query agent for insights over processed data
 
 The project demonstrates real-world data engineering and analytics workflows using cloud-native tools.
+
+
+🧑‍💻 Interface Layer (interface-main/)
+
+Admin and Doctor interfaces for uploading:
+
+Patient data
+
+Visit records
+
+Prescriptions
+
+Data stored in MongoDB
+
+Deployed using:
+
+Render (backend)
+
+Vercel (frontend)
+
+This layer acts as the data source for the analytics pipeline.
